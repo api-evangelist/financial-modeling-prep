@@ -164,6 +164,9 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/financial-modeling-prep-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -194,7 +197,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-12T062655.yml:
@@ -332,6 +335,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/financial-modeling-prep-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -384,33 +390,63 @@ artifacts:
   overlays/financial-modeling-prep-balance-sheet-statement-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-balance-sheet-statement-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-cash-flow-statement-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-cash-flow-statement-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-historical-price-full-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-historical-price-full-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-income-statement-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-income-statement-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-insider-trading-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-insider-trading-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-profile-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-profile-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-quote-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-quote-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-ratios-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-ratios-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-search-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/financial-modeling-prep-stock-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/financial-modeling-prep-stock-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/financial-modeling-prep-packages.yml:
     method: unknown
     evidence: no authorship recorded
@@ -487,9 +523,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/financial-modeling-prep-quote-and-history.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/financial-modeling-prep-sla.yml:
     method: generated
     evidence: declared in the artifact
   terms/financial-modeling-prep-terms-of-service.yml:
