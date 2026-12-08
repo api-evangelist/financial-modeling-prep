@@ -103,12 +103,11 @@ Individual events and webhooks the provider emits.
 - [/](https://apis.io/channels/financial-modeling-prep/stream/)
 - [/](https://apis.io/channels/financial-modeling-prep/untitled/)
 
-#### MCP servers (2)
+#### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
 
 - [financial-modeling-prep](https://apis.io/servers/financial-modeling-prep/financial-modeling-prep/)
-- [mcp](https://apis.io/servers/financial-modeling-prep/mcp/)
 
 #### Agentic access (1)
 
