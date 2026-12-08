@@ -103,17 +103,33 @@ Individual events and webhooks the provider emits.
 - [/](https://apis.io/channels/financial-modeling-prep/stream/)
 - [/](https://apis.io/channels/financial-modeling-prep/untitled/)
 
-#### MCP servers (1)
+#### MCP servers (2)
 
 Model Context Protocol servers that expose the API to agents.
 
 - [financial-modeling-prep](https://apis.io/servers/financial-modeling-prep/financial-modeling-prep/)
+- [mcp](https://apis.io/servers/financial-modeling-prep/mcp/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Financial Modeling Prep Agentic Access](https://apis.io/agentic-access/financial-modeling-prep/financial-modeling-prep-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [CompanyProfile](https://apis.io/schemas/financial-modeling-prep/financial-modeling-prep-company-profile/)
+- [HistoricalPriceResponse](https://apis.io/schemas/financial-modeling-prep/financial-modeling-prep-historical-price-response/)
+- [IncomeStatement](https://apis.io/schemas/financial-modeling-prep/financial-modeling-prep-income-statement/)
+- [Quote](https://apis.io/schemas/financial-modeling-prep/financial-modeling-prep-quote/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Financial Modeling Prep Context](https://apis.io/jsonld/financial-modeling-prep/financial-modeling-prep-context/)
 
 #### Collections (28)
 
@@ -146,26 +162,37 @@ Postman and Open Collection request collections.
 - [Financial Modeling Prep Quote API](https://apis.io/collections/financial-modeling-prep/postman-financial-modeling-prep-quote-api/)
 - …and 3 more published on APIs.io
 
-#### Overlays (10)
+#### Overlays (20)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Financial Modeling Prep Balance Sheet Statement Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-balance-sheet-statement-api-overlay/)
+- [Financial Modeling Prep Balance Sheet Statement Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-balance-sheet-statement-api-phrasing-overlay/)
 - [Financial Modeling Prep Cash Flow Statement Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-cash-flow-statement-api-overlay/)
+- [Financial Modeling Prep Cash Flow Statement Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-cash-flow-statement-api-phrasing-overlay/)
 - [Financial Modeling Prep Historical Price Full Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-historical-price-full-api-overlay/)
+- [Financial Modeling Prep Historical Price Full Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-historical-price-full-api-phrasing-overlay/)
 - [Financial Modeling Prep Income Statement Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-income-statement-api-overlay/)
+- [Financial Modeling Prep Income Statement Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-income-statement-api-phrasing-overlay/)
 - [Financial Modeling Prep Insider Trading Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-insider-trading-api-overlay/)
+- [Financial Modeling Prep Insider Trading Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-insider-trading-api-phrasing-overlay/)
 - [Financial Modeling Prep Profile Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-profile-api-overlay/)
+- [Financial Modeling Prep Profile Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-profile-api-phrasing-overlay/)
 - [Financial Modeling Prep Quote Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-quote-api-overlay/)
+- [Financial Modeling Prep Quote Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-quote-api-phrasing-overlay/)
 - [Financial Modeling Prep Ratios Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-ratios-api-overlay/)
+- [Financial Modeling Prep Ratios Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-ratios-api-phrasing-overlay/)
 - [Financial Modeling Prep Search Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-search-api-overlay/)
+- [Financial Modeling Prep Search Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-search-api-phrasing-overlay/)
 - [Financial Modeling Prep Stock Api Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-stock-api-overlay/)
+- [Financial Modeling Prep Stock Api Phrasing Overlay](https://apis.io/overlays/financial-modeling-prep/financial-modeling-prep-stock-api-phrasing-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Financial Modeling Prep — asyncapi rules](https://apis.io/rules/financial-modeling-prep/financial-modeling-prep-asyncapi-spectral-rules/)
+- [Financial Modeling Prep API Rules](https://apis.io/rules/financial-modeling-prep/financial-modeling-prep-rules/)
 
 #### Security (3)
 
@@ -175,11 +202,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Financial Modeling Prep Domain Security](https://apis.io/security/financial-modeling-prep/financial-modeling-prep-domain-security/)
 - [Financial Modeling Prep Trust Center](https://apis.io/security/financial-modeling-prep/financial-modeling-prep-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Financial Modeling Prep Plans Pricing](https://apis.io/plans/financial-modeling-prep/financial-modeling-prep-plans-pricing/)
+- [Financial Modeling Prep Price Estimates](https://apis.io/plans/financial-modeling-prep/financial-modeling-prep-price-estimates/)
 
 #### Rate limits (1)
 
@@ -197,13 +225,15 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://site.financialmodelingprep.com/)
+- [Website](https://site.financialmodelingprep.com/?utm_source=publicapis&utm_medium=referral&utm_campaign=new-campaign&utm_content=apis-io)
 - [Documentation](https://site.financialmodelingprep.com/developer/docs)
+- [Getting started](https://site.financialmodelingprep.com/developer/docs)
 - [API reference](https://site.financialmodelingprep.com/developer/docs)
 - [Pricing](https://site.financialmodelingprep.com/developer/docs/pricing)
-- [Support](https://site.financialmodelingprep.com/contact)
+- [Support](https://site.financialmodelingprep.com/help-center)
 - [Blog](https://site.financialmodelingprep.com/market-news)
 - [Compliance](https://site.financialmodelingprep.com/trust)
+- [Trust centre](https://trust.financialmodelingprep.com/)
 - [Terms of service](https://site.financialmodelingprep.com/terms-of-service)
 - [Privacy policy](https://site.financialmodelingprep.com/privacy-policy)
 - [GitHub](https://github.com/FinancialModelingPrep)
@@ -211,32 +241,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 69.4** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 51.7 |
-| Contract governance | 15.9 |
-| Operational transparency | 73.7 |
-| Developer ergonomics | 48.2 |
-| Access clarity | 92.1 |
+| Discoverability | 75.0 |
+| Contract quality | 64.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 69.0 |
+| Developer ergonomics | 71.9 |
+| Access clarity | 93.6 |
 
-**Agent readiness 38.6** — agent-ready
+**Agent readiness 49.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | na |
-| MCP Server | — |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | na |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
-| Agent Skills | derived (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -247,8 +277,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 33.3** — Securities & Market Data
+**Regulatory alignment 27.8** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/financial-modeling-prep/](https://apis.io/providers/financial-modeling-prep/).
 
